@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "com.tuservidor.cobbedungeons.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "injectors": { "defaultRequire": 0 }
+}
